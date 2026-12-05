@@ -48,3 +48,9 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Setup.ps1 -Uninstall
 ## 作者网站
 
 代充网站 [aishopvip.com](https://aishopvip.com)。
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+更多我用 AI 做的工具和教程：[jedliuai.com](https://jedliuai.com/)
